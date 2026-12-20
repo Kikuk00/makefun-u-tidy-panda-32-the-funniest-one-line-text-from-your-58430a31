@@ -6,4 +6,4 @@
 
 A deadpan one-line text from an alarm clock after the fifth snooze, reporting the situation to the meeting, the cold floor, and the blanket.
 
-> Snooze five logged at 7:45. I have told the 8:30 meeting, the cold floor, and the blanket. Only the blanket is still on your side.
+> Snooze five logged at 7:45. I've told the 8:30 meeting, the cold floor, and your blanket. Only the blanket is still on your side.
